@@ -23,7 +23,7 @@
     ],
     "require": {
         "php": ">=7.2",
-        "nesbot/carbon": "^2.17",
+        "nesbot/carbon": "^2.17|^3",
         "web-token/jwt-easy": "^2.1",
         "web-token/jwt-signature-algorithm-hmac": "^2.1",
         "web-token/jwt-encryption-algorithm-aesgcm": "^2.1",
